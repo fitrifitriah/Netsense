@@ -1,0 +1,21 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment files with secrets (keep .env.production since it's empty)
+.env.local
+.env.*.local
+
+# VS Code
+.vscode/settings.json
+
+# Docker volumes (local only)
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db

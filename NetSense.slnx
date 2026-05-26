@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NetSense.API/NetSense.API.csproj" />
+    <Project Path="src/NetSense.Core/NetSense.Core.csproj" />
+    <Project Path="src/NetSense.Infrastructure/NetSense.Infrastructure.csproj" />
+    <Project Path="src/NetSense.Shared/NetSense.Shared.csproj" />
+  </Folder>
+</Solution>
